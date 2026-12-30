@@ -4,6 +4,10 @@ A full-stack web application that helps users maintain a personal diary, organiz
 
 Built using **Java, Spring Boot, React.js, MySQL, and the Groq API**, the application combines diary management, authentication, and AI features in one place.
 
+🌐 **Live Application:** https://ai-powered-personal-digital-diary.vercel.app/
+
+💻 **GitHub Repository:** https://github.com/BhavanaChennu/AI-Powered-Personal-Digital-Diary
+
 ## ✨ Features
 
 - **User Authentication:** Registration and login using Spring Security and JWT-based authentication.
